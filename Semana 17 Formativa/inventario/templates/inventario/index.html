@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Página de Inicio</title>
+</head>
+<body>
+    <h1>Menú Principal de Inventario</h1>
+    
+    <h2>Gestión de Categorías</h2>
+    <ul>
+        <li><a href="{% url 'categoria_list' %}">Ver Listado de Categorías</a></li>
+        <li><a href="{% url 'categoria_create' %}">Crear Nueva Categoría</a></li>
+    </ul>
+
+    <h2>Gestión de Productos</h2>
+    <ul>
+        <li><a href="{% url 'producto_list' %}">Ver Listado de Productos</a></li>
+        <li><a href="{% url 'producto_create' %}">Crear Nuevo Producto</a></li>
+    </ul>
+    
+</body>
+</html>
